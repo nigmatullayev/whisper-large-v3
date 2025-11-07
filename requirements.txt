@@ -1,0 +1,4 @@
+runpod
+torch
+openai-whisper
+ffmpeg-python
